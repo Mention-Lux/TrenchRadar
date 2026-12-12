@@ -13,7 +13,7 @@ This document outlines the architecture for implementing Reddit data collection,
 #### Reddit API Client (`src/lib/reddit/client.ts`)
 ```typescript
 class RedditClient {
-  - authenticate(): Promise<string> // OAuth 2.0
+  - authenticate(): Promise<string> // OAuth 3.0
   - getHotPosts(subreddit: string, limit: number): Promise<Post[]>
   - getComments(postId: string): Promise<Comment[]>
   - getRateLimitStatus(): RateLimitInfo
