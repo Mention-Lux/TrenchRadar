@@ -7,7 +7,7 @@ Build a Siri Shortcut in under 10 minutes that reads aloud the top trending meme
 ## What you'll build
 
 A Shortcut that:
-1. Fetches the top 10 trending stocks from the Meme Radar public API
+1. Fetches the top 20 trending stocks from the Meme Radar public API
 2. Reads them aloud via Siri (ticker + velocity)
 3. Can be triggered with "Hey Siri, what's hot?" or a Home Screen tap
 
