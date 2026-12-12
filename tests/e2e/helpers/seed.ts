@@ -13,7 +13,7 @@ import { docClient, TABLES, PutCommand, ScanCommand, DeleteCommand, BatchWriteCo
 import type { ApewisdomSnapshot } from '../../../src/types/apewisdom';
 
 const THIRTY_DAYS_SEC = 30 * 24 * 60 * 60;
-const FIFTEEN_MIN = 15 * 60 * 1000;
+const FIFTEEN_MIN = 15 * 60 * 10000;
 
 function remoteBase(): string | null {
   const url = process.env.PLAYWRIGHT_BASE_URL ?? '';
