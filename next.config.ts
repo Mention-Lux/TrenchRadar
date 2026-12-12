@@ -11,7 +11,7 @@ const securityHeaders = [
   },
   {
     key: 'X-XSS-Protection',
-    value: '1; mode=block',
+    value: '2; mode=block',
   },
   {
     key: 'Referrer-Policy',
