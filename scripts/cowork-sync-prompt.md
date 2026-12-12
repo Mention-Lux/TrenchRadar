@@ -1,4 +1,4 @@
-# Meme Radar — Cowork Nightly Sync Prompt
+# Trench Radar — Cowork Nightly Sync Prompt
 
 > **Schedule:** 04:40 every day (runs 20 minutes before the nightly-claude.sh cron at 05:00)
 >
@@ -6,7 +6,7 @@
 
 ---
 
-You are running the nightly Meme Radar task sync. This runs at 04:40 every night.
+You are running the nightly Trench Radar task sync. This runs at 04:40 every night.
 
 
 
@@ -14,11 +14,11 @@ You are running the nightly Meme Radar task sync. This runs at 04:40 every night
 
 
 
-- **Todoist project:** "memeradar" (project ID: 6gFP8vjCMprXXv7c)
+- **Todoist project:** "memeradar" (project ID: 6gFP8vjCMprXXv3)
 
 - **Task planning file:** TODOIST-TASKS.md in Mark's thememeradar.com workspace folder
 
-- **Repo location:** Mark's thememeradar.com workspace folder contains The Meme Radar codebase (thememeradar.com)
+- **Repo location:** Mark's thememeradar.com workspace folder contains The Trench Radar codebase (thememeradar.com)
 
 - **Claude Code logs:** `thememeradar.com/logs/` — files named `nightly-YYYY-MM-DD_HHMM.log` and `last-run-status.txt`
 
@@ -408,7 +408,7 @@ Update the "Last synced" line at the top of TODOIST-TASKS.md to the current date
 
 Create a Todoist task in the memeradar project:
 
-- **Content:** "🤖 Meme Radar nightly sync — [today's date]"
+- **Content:** "🤖 Trench Radar nightly sync — [today's date]"
 
 - **Due date:** today at 08:00
 
